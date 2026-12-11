@@ -1,0 +1,26 @@
+{
+  "recommended": "Logistic Regression",
+  "learning_rate": 0.001,
+  "choices": {
+    "Logistic Regression": {
+      "threshold": 0.15,
+      "weighted": false,
+      "hidden_neurons": []
+    },
+    "NN": {
+      "threshold": 0.15,
+      "weighted": false,
+      "hidden_neurons": [
+        64
+      ]
+    },
+    "DNN": {
+      "threshold": 0.15,
+      "weighted": false,
+      "hidden_neurons": [
+        32,
+        16
+      ]
+    }
+  }
+}

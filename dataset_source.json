@@ -1,0 +1,18 @@
+{
+  "title": "Employee Attrition & HR Analytics 2026",
+  "publisher": "Udit Jain (uditjain13)",
+  "url": "https://www.kaggle.com/datasets/uditjain13/employee-attrition-and-hr-analytics-2026",
+  "metadata_endpoint": "https://www.kaggle.com/api/v1/datasets/view/uditjain13/employee-attrition-and-hr-analytics-2026",
+  "checked_local_date": "2026-10-25",
+  "rows": 5000,
+  "columns": 29,
+  "target_counts": {
+    "No": 4105,
+    "Yes": 895
+  },
+  "downloads_at_check": 1400,
+  "votes_at_check": 32,
+  "data_card_provenance": "Synthetic dataset generated with NumPy for classification and visualization practice; no real person or company records.",
+  "data_card_license": "CC0",
+  "sha256": "46f96a32f09160995ab8e48e990f0d4716b9a00591d8092d1eff42fa2cf7b293"
+}

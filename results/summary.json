@@ -1,0 +1,42 @@
+{
+  "recommended": "Logistic Regression",
+  "criteria_met": true,
+  "dnn_auc_gain": -0.024238052790234055,
+  "dnn_f1_gain": 0.0015518108102201,
+  "test": [
+    {
+      "Model": "Logistic Regression",
+      "Threshold": 0.15,
+      "Class weights": false,
+      "Precision": 0.3325526932084309,
+      "Recall": 0.7932960893854749,
+      "F1": 0.46864686468646866,
+      "ROC-AUC": 0.8027681189991765
+    },
+    {
+      "Model": "NN",
+      "Threshold": 0.15,
+      "Class weights": false,
+      "Precision": 0.332541567695962,
+      "Recall": 0.7821229050279329,
+      "F1": 0.4666666666666667,
+      "ROC-AUC": 0.7986173014242066
+    },
+    {
+      "Model": "DNN",
+      "Threshold": 0.15,
+      "Class weights": false,
+      "Precision": 0.3341176470588235,
+      "Recall": 0.7932960893854749,
+      "F1": 0.47019867549668876,
+      "ROC-AUC": 0.7785300662089425
+    }
+  ],
+  "encoded_features": 71,
+  "nn_parameters": 4673,
+  "dnn_parameters": 2849,
+  "class_weights": {
+    "0": 0.6090133982947625,
+    "1": 2.793296089385475
+  }
+}

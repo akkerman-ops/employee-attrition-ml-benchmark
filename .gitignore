@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.csv
+!results/*.csv
+*.pt
+*.pth
+*.keras
+.env
+.env.*
